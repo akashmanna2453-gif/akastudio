@@ -19,20 +19,6 @@
 </head>
 
 <body>
-  <div class="page-loader" id="pageLoader" aria-hidden="true">
-    <div class="loader-content">
-      <span class="loader-mark">AKA.STUDIO</span>
-      <div class="loader-line"></div>
-    </div>
-  </div>
-
-  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
-
-  <!-- Full-site background video (replace with your preferred MP4) -->
-  <video id="bgVideo" autoplay muted loop playsinline poster="assets/bg-poster.jpg" aria-hidden="true">
-    <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
-  </video>
-
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
       <a href="#home" class="brand-logo">
@@ -42,7 +28,8 @@
         </span>
         <span class="brand-text">AKA.<span>STUDIO</span></span>
       </a>
-      <button class="nav-toggle" id="navToggle" aria-label="Open navigation" aria-expanded="false">
+      <button class="nav-toggle" id="navToggle" aria-label="Open navigation" aria-expanded="false"
+        aria-controls="siteNav">
         <span></span>
       </button>
       <nav class="site-nav" id="siteNav" aria-label="Primary">
@@ -94,11 +81,6 @@
           <div class="glow soft"></div>
           <div class="hero-screen-wrapper">
             <div class="hero-screen">
-              <!-- Hero-area video positioned inside the rounded screen -->
-              <video class="hero-video" autoplay muted loop playsinline aria-hidden="true"
-                poster="assets/hero-poster.jpg">
-                <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
-              </video>
               <div class="screen-top">
                 <span></span><span></span><span></span>
               </div>
@@ -165,8 +147,8 @@
         </div>
         <div class="project-grid">
           <article class="project-card">
-            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80"
-              alt="Restaurant interior website preview">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80"
+              alt="Restaurant interior website preview" loading="lazy" decoding="async">
             <div class="project-copy">
               <h3>Akash's Restaurant</h3>
               <p>Modern restaurant website showcasing menu, contact CTA and polished visuals.</p>
@@ -175,8 +157,8 @@
             </div>
           </article>
           <article class="project-card">
-            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80"
-              alt="Fine dining restaurant website preview">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80"
+              alt="Fine dining restaurant website preview" loading="lazy" decoding="async">
             <div class="project-copy">
               <h3>Velvet Spoon</h3>
               <p>Clean restaurant site with a refined menu layout and responsive design.</p>
@@ -185,8 +167,8 @@
             </div>
           </article>
           <article class="project-card">
-            <img src="https://images.unsplash.com/photo-1526256262350-7da7584cf5eb?auto=format&fit=crop&w=1200&q=80"
-              alt="Doctor website preview">
+            <img src="https://images.unsplash.com/photo-1526256262350-7da7584cf5eb?auto=format&fit=crop&w=900&q=80"
+              alt="Doctor website preview" loading="lazy" decoding="async">
             <div class="project-copy">
               <h3>Dr. Monisa Manna</h3>
               <p>Professional medical website design for a doctor with appointment-ready layout.</p>
@@ -195,8 +177,8 @@
             </div>
           </article>
           <article class="project-card">
-            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1200&q=80"
-              alt="Gaming website preview">
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=80"
+              alt="Gaming website preview" loading="lazy" decoding="async">
             <div class="project-copy">
               <h3>Neon Arch</h3>
               <p>Neon-inspired gaming landing page with bold visuals and interactive energy.</p>
@@ -381,55 +363,55 @@
           <h2>Frequently asked questions</h2>
         </div>
         <div class="accordion" id="faqAccordion">
-          <button class="accordion-item" aria-expanded="false">
+          <button class="accordion-item" aria-expanded="false" aria-controls="faqAnswer1">
             <span>Is ₹1499 the final price?</span>
             <span class="accordion-icon">+</span>
           </button>
-          <div class="accordion-panel">
+          <div class="accordion-panel" id="faqAnswer1" aria-hidden="true">
             <p>₹1499 is the starting price. Final pricing depends on the website's features, number of pages and custom
               requirements.</p>
           </div>
-          <button class="accordion-item" aria-expanded="false">
+          <button class="accordion-item" aria-expanded="false" aria-controls="faqAnswer2">
             <span>Will my website work on mobile?</span>
             <span class="accordion-icon">+</span>
           </button>
-          <div class="accordion-panel">
+          <div class="accordion-panel" id="faqAnswer2" aria-hidden="true">
             <p>Yes. Every website is designed to be responsive and mobile-friendly.</p>
           </div>
-          <button class="accordion-item" aria-expanded="false">
+          <button class="accordion-item" aria-expanded="false" aria-controls="faqAnswer3">
             <span>Can I use my own WhatsApp number?</span>
             <span class="accordion-icon">+</span>
           </button>
-          <div class="accordion-panel">
+          <div class="accordion-panel" id="faqAnswer3" aria-hidden="true">
             <p>Yes. Your website can redirect visitors to the WhatsApp number you provide.</p>
           </div>
-          <button class="accordion-item" aria-expanded="false">
+          <button class="accordion-item" aria-expanded="false" aria-controls="faqAnswer4">
             <span>Can you make a custom design?</span>
             <span class="accordion-icon">+</span>
           </button>
-          <div class="accordion-panel">
+          <div class="accordion-panel" id="faqAnswer4" aria-hidden="true">
             <p>Yes. The design can be customized according to your brand, business and requirements.</p>
           </div>
-          <button class="accordion-item" aria-expanded="false">
+          <button class="accordion-item" aria-expanded="false" aria-controls="faqAnswer5">
             <span>Can you deploy the website?</span>
             <span class="accordion-icon">+</span>
           </button>
-          <div class="accordion-panel">
+          <div class="accordion-panel" id="faqAnswer5" aria-hidden="true">
             <p>Yes. Deployment assistance can be provided.</p>
           </div>
-          <button class="accordion-item" aria-expanded="false">
+          <button class="accordion-item" aria-expanded="false" aria-controls="faqAnswer6">
             <span>Do you use a backend or database?</span>
             <span class="accordion-icon">+</span>
           </button>
-          <div class="accordion-panel">
+          <div class="accordion-panel" id="faqAnswer6" aria-hidden="true">
             <p>No. These websites are delivered as static sites — no backend or database required. Integrations are
               provided via links or lightweight client-side setups (WhatsApp, LinkedIn, GitHub profiles/links).</p>
           </div>
-          <button class="accordion-item" aria-expanded="false">
+          <button class="accordion-item" aria-expanded="false" aria-controls="faqAnswer7">
             <span>How do I start?</span>
             <span class="accordion-icon">+</span>
           </button>
-          <div class="accordion-panel">
+          <div class="accordion-panel" id="faqAnswer7" aria-hidden="true">
             <p>Simply click any WhatsApp button and send your requirements.</p>
           </div>
         </div>
